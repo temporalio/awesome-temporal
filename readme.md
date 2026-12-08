@@ -111,7 +111,7 @@ Temporal is a [durable execution system](https://youtu.be/W0Ygep6iCJY?t=609). It
 - [`tsurdilo/swtemporal`](https://github.com/tsurdilo/swtemporal) - Use the [Serverless Workflow DSL](https://serverlessworkflow.io/).
 
 ## Tools
-
+- [temporal-saga](https://github.com/tsanydzul/temporal-saga) - Deterministic Saga (compensating transaction) library for the Temporal Go SDK with ContinueAsNew Export/Restore, Pivot Commit, bounded parallel rollback, and Signal-based human intervention.
 - [`alexandrevilain/temporal-operator`](https://github.com/alexandrevilain/temporal-operator) - Kubernetes operator to deploy and manage Temporal Clusters.
 - [`rross/temporal-cloud-run`](https://github.com/rross/temporal-cloud-run) - Pulumi scripts for creating and configuring a Google Cloud Project and using Cloud Build to deploy a Temporal worker and the Open Telemetry Connector in Cloud Run
 - [`northpowered/temporal-rest-executor`](https://github.com/northpowered/temporal-rest-executor) - Simple REST server (with Swagger UI) to execute any activity/workflow in Temporal namespace. Useful for development and I&T.

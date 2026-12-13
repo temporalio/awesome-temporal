@@ -437,6 +437,7 @@ Multi-language or language-agnostic samples. (For samples in a specific lang, se
 - [Workflow Builder](https://github.com/synergycodes/workflowbuilder) - Embeddable, data-driven visual workflow editor SDK for React (Apache 2.0). The execution engine is swappable by design and proven with Temporal, giving you a working end-to-end reference for durable AI orchestration.
 - [tenuo-temporal-agent](https://github.com/RajanChavada/tenuo-temporal-agent) - AEO agent that audits a site for AI search visibility, then edits its crawler files and HTML schema via PRs, with each Temporal activity scoped by a Tenuo warrant
 - [Aixle Flow](https://github.com/AixleHQ/flow) - Self-hosted Kanban board for AI coding agents (Rails, Temporal Ruby SDK, Apache 2.0). Each card starts a Temporal workflow whose steps run Claude Code, Codex, Gemini CLI or other CLI agents in their own containers, with retries, parallel steps and human approval gates.
+- [TulipFarm](https://github.com/TulipFarm/tulipfarm) - Self-hosted workspace where AI agents run business operations (TypeScript, Temporal TypeScript SDK, AGPL-3.0). Agents work from shared data tables, files and knowledge, and repeatable workflows with human approval steps run as Temporal workflows that survive restarts.
 
 ## Credits
 

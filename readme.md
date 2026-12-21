@@ -119,6 +119,7 @@ Temporal is a [durable execution system](https://youtu.be/W0Ygep6iCJY?t=609). It
 - [`Krishnachaitanyakc/temporal-postgres-visibility`](https://github.com/Krishnachaitanyakc/temporal-postgres-visibility) - Reduces PostgreSQL Visibility index bloat by converting unused Search Attribute indexes on `executions_visibility` to partial indexes, with a REINDEX and autovacuum runbook.
 - [`metalbear-co/mirrord`](https://github.com/metalbear-co/mirrord) - Run a Temporal worker on your machine against a shared Kubernetes cluster. The mirrord Operator (paid) splits a task queue with a gRPC proxy and virtual task queues, so each developer's worker gets only the tasks that match its filter on Temporal headers or search attributes.
 - [`keploy/keploy`](https://github.com/keploy/keploy) - Records real Temporal responses at the wire protocol and replays them as mocks, so CI tests run without a Temporal instance.
+- [Agnost AI](https://docs.agnost.ai/temporal) - Evals and monitoring for AI agents. The guide exports OpenAI Agents SDK workflows on Temporal over OpenTelemetry with Temporal's replay-safe tracer provider, so each workflow's agent runs, model calls and tool calls appear once as a conversation, without duplicate spans on replay.
 
 ### Terraform Providers
 

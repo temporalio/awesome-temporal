@@ -250,6 +250,7 @@ Multi-language or language-agnostic samples. (For samples in a specific lang, se
 ### Samples
 
 - [`temporalio/samples-typescript`](https://github.com/temporalio/samples-typescript)
+- [Durable fulfillment with Stripe and Temporal](https://github.com/ms1ny-hue/stripe-temporal-durable-fulfillment) - TypeScript reference showing delayed payment signals, approval deadlines and an idempotent SQLite outbox for fulfillment intents with local tests.
 
 ### Libraries
 

@@ -69,6 +69,7 @@ Temporal is a [durable execution system](https://youtu.be/W0Ygep6iCJY?t=609). It
 - [Rust](#rust)
 - [Clojure](#clojure)
 - [Zig](#zig)
+- [Blood](#blood)
 - [Elixir](#elixir)
 - [Erlang](#erlang)
 - [Haskell](#haskell)
@@ -405,6 +406,10 @@ Multi-language or language-agnostic samples. (For samples in a specific lang, se
 ## Zig
 
 - [Zig SDK](https://github.com/mikeacjones/temporal-sdk-zig)
+
+## Blood
+
+- [Blood SDK](https://github.com/mikeacjones/temporal-sdk-blood)
 
 ## Elixir
 
